@@ -1670,3 +1670,213 @@ h2 .accent-text {
 .hero-title h1 {
   font-size: clamp(2.9rem, 7.3vw, 7rem);
 }
+
+/* ===== Formulário e FAQ do diagnóstico (18/11/2026) ===== */
+.dt-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin-top: 36px;
+}
+
+.dt-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.dt-field-full {
+  grid-column: 1 / -1;
+}
+
+.dt-field label {
+  color: rgba(245, 245, 245, 0.78);
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.dt-opt {
+  color: var(--gray, #a3a3a3);
+  font-weight: 400;
+}
+
+.dt-field input,
+.dt-field select,
+.dt-field textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(245, 245, 245, 0.14);
+  border-radius: 14px;
+  background: rgba(23, 23, 23, 0.72);
+  color: var(--white, #f5f5f5);
+  font-family: Inter, sans-serif;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.dt-field textarea {
+  resize: vertical;
+  min-height: 92px;
+}
+
+.dt-field input::placeholder,
+.dt-field textarea::placeholder {
+  color: rgba(245, 245, 245, 0.34);
+}
+
+.dt-field input:focus,
+.dt-field select:focus,
+.dt-field textarea:focus {
+  border-color: #f97316;
+  background: rgba(23, 23, 23, 0.95);
+  outline: none;
+}
+
+.dt-field .dt-invalido {
+  border-color: #f97316;
+}
+
+.dt-field select option {
+  background: #171717;
+  color: #f5f5f5;
+}
+
+.dt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.dt-actions button {
+  border: 0;
+  cursor: pointer;
+  font-family: Inter, sans-serif;
+}
+
+.dt-nota,
+.dt-erro {
+  margin: 0;
+  color: var(--gray, #a3a3a3);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.dt-erro {
+  color: #f97316;
+  font-weight: 600;
+}
+
+.dt-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 900px;
+  margin-top: 32px;
+}
+
+.dt-faq details {
+  padding: 20px 24px;
+  border: 1px solid rgba(245, 245, 245, 0.1);
+  border-radius: 18px;
+  background: rgba(23, 23, 23, 0.55);
+}
+
+.dt-faq summary {
+  cursor: pointer;
+  color: var(--white, #f5f5f5);
+  font-family: Sora, Inter, sans-serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  list-style: none;
+}
+
+.dt-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.dt-faq summary::after {
+  float: right;
+  color: #f97316;
+  content: "+";
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.dt-faq details[open] summary::after {
+  content: "–";
+}
+
+.dt-faq details p {
+  margin: 14px 0 0;
+  color: rgba(245, 245, 245, 0.72);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .dt-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Prova social na home ===== */
+.prova-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.prova-card {
+  padding: 28px;
+  border: 1px solid rgba(245, 245, 245, 0.1);
+  border-radius: 24px;
+  background: rgba(23, 23, 23, 0.55);
+}
+
+.prova-card span {
+  color: #f97316;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.prova-card h3 {
+  margin: 14px 0 10px;
+  font-size: 1.12rem;
+  line-height: 1.25;
+}
+
+.prova-card p {
+  margin: 0;
+  color: rgba(245, 245, 245, 0.7);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 1080px) {
+  .prova-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .prova-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hero: um h1 só, com as linhas como spans em bloco (18/11/2026) */
+h1.hero-title {
+  margin: 20px 0 0;
+}
+
+.hero-linha {
+  display: block;
+}
