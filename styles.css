@@ -2065,3 +2065,7 @@ h2,
 @media (min-width: 1081px) {
   .apoios-grid .niche-card > .tag { justify-self: start; align-self: start; }
 }
+
+@media (max-width: 1080px) {
+  .site-header .menu-button { justify-self: end; width: auto; }
+}
