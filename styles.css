@@ -1880,3 +1880,188 @@ h1.hero-title {
 .hero-linha {
   display: block;
 }
+
+/* =========================================================
+   Escala tipográfica e ajustes de layout (10/12/2026)
+   Uma escala só para o site inteiro. Regra: H1 > H2 > H3
+   em qualquer tela, e o H2 nunca disputa com o hero.
+   ========================================================= */
+:root {
+  --fs-display: clamp(2.9rem, 7.3vw, 6.6rem);  /* H1 da home */
+  --fs-page: clamp(2.5rem, 4.4vw, 4.5rem);     /* H1 das páginas internas */
+  --fs-h2: clamp(2rem, 3.9vw, 3.75rem);        /* títulos de seção */
+  --fs-h3: clamp(1.3rem, 1.7vw, 1.6rem);       /* títulos de card */
+  --fs-label: 0.74rem;                          /* rótulos e kickers */
+  --ls-display: -0.045em;
+  --ls-h2: -0.04em;
+}
+
+h1 { letter-spacing: var(--ls-display); }
+.hero-title h1,
+h1.hero-title { font-size: var(--fs-display); letter-spacing: var(--ls-display); }
+
+.page-hero h1 {
+  font-size: var(--fs-page);
+  line-height: 0.98;
+  letter-spacing: var(--ls-display);
+}
+
+h2,
+.split-copy h2,
+.founder h2,
+.final-inner h2,
+.demo-copy h2,
+.section-title h2,
+.subpage .section-title h2,
+.subpage .template-teaser h2,
+.subpage .connected-block .section-title h2 {
+  font-size: var(--fs-h2);
+  line-height: 1;
+  letter-spacing: var(--ls-h2);
+}
+
+.niche-card h3,
+.apoios-grid .niche-card h3,
+.method-card h3,
+.solution-card h3,
+.feature-card h3,
+.template-card h3 {
+  font-size: var(--fs-h3);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  word-spacing: normal;
+}
+
+/* Rótulos: um estilo só para kicker, número de etapa e pilar */
+.method-card span,
+.solution-card > span {
+  font-family: Sora, Inter, sans-serif;
+  font-size: var(--fs-label);
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.eyebrow,
+.section-kicker { font-weight: 800; }
+
+.method-card h3 { margin-top: 40px; }
+.solution-card h3 { margin-top: 40px; }
+
+/* Botões: peso 700 lê mais limpo ao lado dos títulos em Sora */
+.button { font-weight: 700; letter-spacing: -0.01em; }
+
+/* Logos com width/height no HTML (evita salto de layout) */
+.brand img,
+.site-footer img { height: auto; }
+
+.portrait-frame picture { display: block; width: 100%; height: 100%; }
+
+/* Cards dos três apoios: título, texto e lista alinhados entre colunas */
+@media (min-width: 1081px) {
+  .niche-grid.apoios-grid { grid-template-rows: auto; }
+  .apoios-grid .niche-card {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+}
+
+/* Textos de apoio novos */
+.cta-note {
+  margin: 18px auto 0 !important;
+  color: rgba(245, 245, 245, 0.56);
+  font-size: 0.9rem !important;
+}
+
+.section-sub {
+  max-width: 680px;
+  margin: 0;
+  color: rgba(245, 245, 245, 0.68);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.prova-nota {
+  max-width: 760px;
+  margin-top: 26px;
+  color: rgba(245, 245, 245, 0.62);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.dt-depois {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  padding: 22px;
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  border-radius: 18px;
+  background: rgba(249, 115, 22, 0.06);
+}
+
+.dt-depois[hidden] { display: none; }
+.dt-depois p { margin: 0; color: rgba(245, 245, 245, 0.82); }
+
+.solution-card p a { color: var(--orange); }
+
+@media (max-width: 1080px) {
+  .menu-button {
+    min-height: 40px;
+    padding: 0 16px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+}
+
+@media (max-width: 760px) {
+  h2,
+  .split-copy h2,
+  .founder h2,
+  .final-inner h2,
+  .demo-copy h2,
+  .section-title h2,
+  .subpage .section-title h2,
+  .subpage .template-teaser h2,
+  .subpage .connected-block .section-title h2 {
+    font-size: clamp(1.85rem, 8.2vw, 2.4rem);
+    line-height: 1.04;
+  }
+
+  .hero-title h1,
+  h1.hero-title { font-size: clamp(2.7rem, 12vw, 3.6rem); }
+
+  .page-hero h1 { font-size: clamp(2.2rem, 10vw, 2.9rem); line-height: 1.02; }
+
+  .eyebrow,
+  .section-kicker { letter-spacing: 0.16em; line-height: 1.6; }
+
+  .method-card { min-height: 0; }
+  .method-card h3,
+  .solution-card h3 { margin-top: 18px; }
+  .section-title { margin-bottom: 32px; }
+}
+
+/* Quem pediu menos movimento no sistema não recebe blur nem slide */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal,
+  .text-reveal-content {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+}
+
+@media (min-width: 1081px) {
+  .apoios-grid .niche-card > .tag { justify-self: start; align-self: start; }
+}

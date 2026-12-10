@@ -1,0 +1,35 @@
+# Delvechio Tech
+
+> Estúdio de Campinas (SP) que organiza negócios que dependem de cliente em três apoios: Presença (ser encontrado), Resposta (não perder quem chega) e Retorno (fazer o cliente voltar). Fundado e conduzido por Thiago Delvechio, especialista em automação com IA. Atende em Campinas e região presencialmente, e no Brasil todo de forma remota.
+
+Assinatura: "Ser encontrado. Responder. Fazer voltar."
+
+## O que faz
+
+- Presença: posicionamento e identidade visual, site e landing page, Google Perfil da Empresa, tráfego pago (Google e Meta), conteúdo, criativos e edição de vídeo.
+- Resposta: WhatsApp estruturado, implantação de CRM (Kommo), automações em n8n, agentes de IA que atendem, qualificam e agendam pelo WhatsApp, treinamento da equipe.
+- Retorno: régua de retenção e reativação, lembretes e pós-atendimento, relatórios e painéis de acompanhamento.
+- Execução técnica para agências: CRM, automação e integrações, em canal próprio.
+
+## Para quem
+
+Negócios que já recebem contato (WhatsApp, Instagram, Google, indicação) e perdem gente entre o primeiro contato e a venda, ou não fazem o cliente voltar. Clínicas são o caso mais aprofundado, mas o foco é o problema, não o ramo: lojas, oficinas, escritórios e consultórios também.
+
+## Como começa
+
+Diagnóstico gratuito de 30 minutos por videochamada, sem proposta na mesma conversa. Agendamento: https://calendar.app.google/UBWMXq5cbXeqn14w8
+
+## Páginas
+
+- [Início](https://delvechio.tech/): os três apoios, método e quem faz
+- [Diagnóstico gratuito](https://delvechio.tech/diagnostico/): como funciona, perguntas que fazemos e perguntas frequentes
+- [Clínicas](https://delvechio.tech/clinicas/): os três apoios aplicados a clínicas
+- [Pequenas empresas](https://delvechio.tech/pequenas-empresas/): para loja, oficina, escritório e consultório
+- [Agente de IA no WhatsApp](https://delvechio.tech/agente-ia/): atendimento, qualificação e agendamento
+- [Templates](https://delvechio.tech/templates/): estilos de site e landing page
+
+## Contato
+
+- E-mail: contato@delvechio.tech
+- WhatsApp: +55 19 99156-7756
+- Instagram: https://instagram.com/delvechio.tech

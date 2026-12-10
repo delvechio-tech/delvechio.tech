@@ -23,8 +23,8 @@
     <link rel="icon" href="../assets/favicons/favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20261118" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css?v=20261210" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -116,29 +116,35 @@
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WDCNVPF5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="site-header nav-load" data-header>
       <nav class="desktop-nav left" aria-label="Navegação principal">
-        <a href="../">Home</a>
         <a href="../#apoios">Os três apoios</a>
         <a href="../clinicas/">Clínicas</a>
+        <a href="../pequenas-empresas/">Pequenas empresas</a>
       </nav>
+
       <a class="brand" href="../" aria-label="Delvechio Tech">
-        <img src="../assets/logos/logo-horizontal.svg" alt="Delvechio Tech" />
+        <img src="../assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" />
       </a>
+
       <nav class="desktop-nav right" aria-label="Links secundários">
         <a href="../agente-ia/">Agente IA</a>
-        <a href="../pequenas-empresas/">Pequenas empresas</a>
         <a href="../templates/">Templates</a>
+        <a href="../diagnostico/">Diagnóstico</a>
       </nav>
-      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="mobile-menu">
+        Menu
+      </button>
     </header>
 
     <nav class="mobile-nav" id="mobile-menu" data-mobile-menu aria-label="Navegação mobile">
       <a href="../">Home</a>
       <a href="../#apoios">Os três apoios</a>
       <a href="../clinicas/">Clínicas</a>
-      <a href="../agente-ia/">Agente IA</a>
       <a href="../pequenas-empresas/">Pequenas empresas</a>
+      <a href="../agente-ia/">Agente IA</a>
       <a href="../templates/">Templates</a>
-      <a href="#formulario">Começar o diagnóstico</a>
+      <a href="../diagnostico/">Diagnóstico</a>
+      <a href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Agendar diagnóstico</a>
     </nav>
 
     <main id="top">
@@ -156,8 +162,8 @@
               sai sabendo onde está o buraco — mesmo que decida tapar sozinho.
             </p>
             <div class="hero-actions">
-              <a class="button primary beam-button glow-on-hover" href="#formulario">Começar agora</a>
-              <a class="button secondary" href="#o-que-e">Entender primeiro</a>
+              <a class="button primary beam-button glow-on-hover" href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Escolher meu horário</a>
+              <a class="button secondary" href="https://wa.me/5519991567756?text=Ol%C3%A1%2C%20Thiago.%20Quero%20o%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noreferrer">Prefiro falar no WhatsApp</a>
             </div>
           </div>
           <aside class="hero-system-card reveal delay-200" aria-label="Resumo do diagnóstico">
@@ -207,13 +213,13 @@
         <div class="solution-grid">
           <article class="solution-card flashlight-card reveal">
             <span>01</span>
-            <h3>Você responde o formulário</h3>
-            <p>Oito perguntas, dois minutos. Serve para eu chegar na conversa já sabendo do que a gente vai falar.</p>
+            <h3>Você escolhe o horário</h3>
+            <p>Direto na minha agenda, em menos de um minuto. Se quiser adiantar, responda as oito perguntas <a href="#formulario">mais abaixo</a>.</p>
           </article>
           <article class="solution-card flashlight-card reveal delay-100">
             <span>02</span>
             <h3>A gente conversa 30 minutos</h3>
-            <p>Online ou presencial, se você for de Campinas. Eu pergunto, você responde, a gente olha junto.</p>
+            <p>Por videochamada, ou presencial se você for de Campinas. Eu pergunto, você responde, a gente olha junto.</p>
           </article>
           <article class="solution-card flashlight-card reveal delay-200">
             <span>03</span>
@@ -286,8 +292,9 @@
 
       <section class="section" id="formulario">
         <div class="section-title reveal">
-          <span class="section-kicker">05 / Começar</span>
+          <span class="section-kicker">05 / Prefere contar antes?</span>
           <h2>Oito perguntas. Dois minutos.</h2>
+          <p class="section-sub">As respostas vão pelo WhatsApp, e eu chego na conversa já sabendo do que a gente vai falar.</p>
         </div>
         <form class="dt-form reveal delay-100" id="form-diagnostico" novalidate>
           <div class="dt-field">
@@ -356,8 +363,12 @@
             <textarea id="f-obs" name="obs" rows="3" placeholder="O que mais te incomoda hoje"></textarea>
           </div>
           <div class="dt-actions dt-field-full">
-            <button class="button primary beam-button glow-on-hover" type="submit">Enviar e abrir o WhatsApp</button>
+            <button class="button primary beam-button glow-on-hover" type="submit">Enviar pelo WhatsApp</button>
             <p class="dt-nota">Suas respostas vão montadas na mensagem do WhatsApp. Nada fica guardado neste site.</p>
+          </div>
+          <div class="dt-depois dt-field-full" id="form-depois" hidden>
+            <p><strong>Recebi.</strong> Para não ficar no vai e vem de mensagem, já escolha o horário da conversa:</p>
+            <a class="button primary" href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Escolher meu horário</a>
           </div>
           <p class="dt-erro dt-field-full" id="form-erro" hidden>Faltou responder alguma pergunta obrigatória.</p>
         </form>
@@ -399,24 +410,26 @@
           <h2>Qual das três pernas está faltando no seu negócio?</h2>
           <p>Trinta minutos, de graça, sem compromisso. Se preferir falar direto, é só chamar.</p>
           <div class="hero-actions">
-            <a class="button primary beam-button glow-on-hover" href="#formulario">Responder o formulário</a>
-            <a class="button secondary" href="https://wa.me/5519991567756?text=Ol%C3%A1%2C%20Thiago.%20Quero%20o%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noreferrer">Chamar no WhatsApp</a>
+            <a class="button primary beam-button glow-on-hover" href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Agendar diagnóstico gratuito</a>
+            <a class="button secondary" href="https://wa.me/5519991567756?text=Ol%C3%A1%2C%20Thiago.%20Quero%20o%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noreferrer">Prefiro falar no WhatsApp</a>
           </div>
+          <p class="cta-note">Você escolhe o horário direto na minha agenda. Videochamada de 30 minutos.</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <img src="../assets/logos/logo-horizontal.svg" alt="Delvechio Tech" />
+      <img src="../assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" />
       <p>Ser encontrado. Responder. Fazer voltar.</p>
       <div>
+        <a href="../diagnostico/">Diagnóstico</a>
         <a href="../templates/">Templates</a>
         <a href="https://instagram.com/delvechio.tech" target="_blank" rel="noreferrer">Instagram</a>
         <a href="mailto:contato@delvechio.tech">contato@delvechio.tech</a>
       </div>
     </footer>
 
-    <script src="../script.js?v=20261118"></script>
+    <script src="../script.js?v=20261210"></script>
     <script>
       (function(){
         var f=document.getElementById('form-diagnostico');
@@ -446,6 +459,7 @@
           if(v('f-obs')) linhas.push('','Observações: '+v('f-obs'));
           if(window.dataLayer) window.dataLayer.push({event:'diagnostico_formulario_enviado'});
           window.open('https://wa.me/5519991567756?text='+encodeURIComponent(linhas.join('\n')),'_blank','noopener');
+          var depois=document.getElementById('form-depois'); if(depois){ depois.hidden=false; }
         });
       })();
     </script>

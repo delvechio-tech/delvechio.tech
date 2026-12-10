@@ -4,3 +4,12 @@ dist/
 .env
 .env.*
 *.log
+
+# Projetos de vídeo e rascunhos que não são o site (não publicar)
+assets/logos/_antigos/
+del-news-dynamic/
+delvechio-tech-promo/
+delvechio-tech-reels/
+reels-captioner/
+vida-em-ordem/
+.hermes/

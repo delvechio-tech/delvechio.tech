@@ -82,6 +82,26 @@ const setupTrackingEvents = () => {
       normalizedHref.includes("api.whatsapp.com") ||
       normalizedHref.includes("web.whatsapp.com");
 
+    const isAgenda =
+      normalizedHref.includes("calendar.app.google") ||
+      normalizedHref.includes("calendar.google.com/calendar/appointments");
+
+    if (isAgenda) {
+      pushTrackingEvent({
+        event: "click_agendamento",
+        click_text: link.textContent.replace(/\s+/g, " ").trim().slice(0, 120),
+        page_path: window.location.pathname,
+        lead_intent: "diagnostico",
+      });
+      pushTrackingEvent({
+        event: "generate_lead",
+        lead_source: "agenda",
+        lead_intent: "diagnostico",
+        page_path: window.location.pathname,
+      });
+      return;
+    }
+
     if (!isWhatsapp) return;
 
     const linkText = link.textContent.replace(/\s+/g, " ").trim();
@@ -113,7 +133,14 @@ const setupTrackingEvents = () => {
   });
 };
 
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 document.addEventListener("DOMContentLoaded", () => {
+  if (prefersReducedMotion) {
+    document.querySelectorAll(".reveal").forEach((el) => el.classList.add("active", "reveal-active"));
+    document.getElementById("hero-title")?.classList.add("reveal-active");
+  }
+
   setTimeout(() => header?.classList.add("loaded"), 100);
   setTimeout(revealHeroTitle, 450);
 

@@ -17,22 +17,24 @@
       name="description"
       content="Todo negócio que depende de cliente se apoia em três coisas: ser encontrado, responder quem chega e fazer o cliente voltar. Diagnóstico gratuito em Campinas e online."
     />
-    <meta property="og:title" content="Delvechio Tech" />
+    <meta property="og:title" content="Delvechio Tech | Ser encontrado. Responder. Fazer voltar." />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Delvechio Tech" />
     <meta property="og:description" content="Ser encontrado. Responder. Fazer voltar." />
     <link rel="canonical" href="https://delvechio.tech/" />
     <meta property="og:image" content="https://delvechio.tech/assets/og/delvechio-tech-og.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://delvechio.tech" />
+    <meta property="og:url" content="https://delvechio.tech/" />
     <meta name="theme-color" content="#090909" />
     <link rel="icon" href="assets/favicons/favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261118" />
+    <link rel="stylesheet" href="styles.css?v=20261210" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,12 +46,20 @@
   "image": "https://delvechio.tech/assets/og/delvechio-tech-og.png",
   "email": "contato@delvechio.tech",
   "telephone": "+55-19-99156-7756",
+  "priceRange": "$$",
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "name": "Agendar diagnóstico gratuito de 30 minutos",
+    "target": "https://calendar.app.google/UBWMXq5cbXeqn14w8"
+  },
   "slogan": "Ser encontrado. Responder. Fazer voltar.",
   "description": "A Delvechio Tech organiza negócios em três apoios — Presença, Resposta e Retorno. Diagnostica qual está faltando e constrói o que falta: site, tráfego, CRM, automação, agentes de IA e retenção.",
   "founder": {
     "@type": "Person",
     "name": "Thiago Delvechio",
-    "jobTitle": "Especialista em automação com IA"
+    "jobTitle": "Especialista em automação com IA",
+    "@id": "https://delvechio.tech/#thiago",
+    "image": "https://delvechio.tech/assets/photos/thiago-delvechio.webp"
   },
   "address": {
     "@type": "PostalAddress",
@@ -72,8 +82,7 @@
     }
   ],
   "sameAs": [
-    "https://instagram.com/delvechio.tech",
-    "https://blog.delvechio.tech"
+    "https://instagram.com/delvechio.tech"
   ],
   "knowsAbout": [
     "automação de atendimento",
@@ -81,7 +90,8 @@
     "agentes de IA no WhatsApp",
     "tráfego pago",
     "criação de sites",
-    "retenção de clientes"
+    "retenção de clientes",
+    "relatórios e dashboards"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -144,7 +154,7 @@
       </nav>
 
       <a class="brand" href="#top" aria-label="Delvechio Tech">
-        <img src="assets/logos/logo-horizontal.svg" alt="Delvechio Tech" />
+        <img src="assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" />
       </a>
 
       <nav class="desktop-nav right" aria-label="Links secundários">
@@ -159,13 +169,14 @@
     </header>
 
     <nav class="mobile-nav" id="mobile-menu" data-mobile-menu aria-label="Navegação mobile">
+      
       <a href="#apoios">Os três apoios</a>
       <a href="clinicas/">Clínicas</a>
       <a href="pequenas-empresas/">Pequenas empresas</a>
       <a href="agente-ia/">Agente IA</a>
       <a href="templates/">Templates</a>
       <a href="diagnostico/">Diagnóstico</a>
-      <a href="https://wa.me/5519991567756?text=Ol%C3%A1%2C%20Thiago.%20Quero%20o%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noreferrer">Chamar no WhatsApp</a>
+      <a href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Agendar diagnóstico</a>
     </nav>
 
     <main id="top">
@@ -304,6 +315,7 @@
               <li>Régua de retenção e reativação</li>
               <li>Lembretes, pós-atendimento e recorrência</li>
               <li>Acompanhamento de quem sumiu</li>
+              <li>Relatórios e painéis do que está voltando</li>
             </ul>
           </article>
         </div>
@@ -375,8 +387,8 @@
           </article>
           <article class="solution-card flashlight-card reveal delay-200">
             <span>Retorno</span>
-            <h3>Régua de retenção</h3>
-            <p>O que acontece depois da venda: lembrete, pós-atendimento, reativação de quem sumiu.</p>
+            <h3>Retenção e painéis</h3>
+            <p>O que acontece depois da venda: lembrete, reativação de quem sumiu e um painel simples para ver o que voltou.</p>
             <a class="card-link compact" href="pequenas-empresas/">Ver pequenas empresas</a>
           </article>
         </div>
@@ -404,7 +416,7 @@
             <p>Otimização de campanha e ajustes no site, com acompanhamento do que entra.</p>
           </article>
         </div>
-        <p class="reveal delay-200" style="max-width:760px;margin-top:26px;color:rgba(245,245,245,.62);font-size:.95rem;line-height:1.65">
+        <p class="prova-nota reveal delay-200">
           Nenhum destes é case publicado ainda: os indicadores estão sendo
           medidos e os nomes dependem de autorização. Prefiro mostrar pouco e
           verdadeiro a inventar número. Quando houver resultado documentado,
@@ -415,7 +427,10 @@
       <section class="section founder">
         <div class="founder-portrait reveal">
           <div class="portrait-frame">
-            <img src="assets/photos/thiago-delvechio.jpg" alt="Thiago Delvechio, fundador da Delvechio Tech" />
+            <picture>
+              <source srcset="assets/photos/thiago-delvechio.webp" type="image/webp" />
+              <img src="assets/photos/thiago-delvechio.jpg" alt="Thiago Delvechio, fundador da Delvechio Tech" width="800" height="1200" loading="lazy" decoding="async" />
+            </picture>
           </div>
           <div class="portrait-badge">
             <img src="assets/logos/simbolo.svg" alt="" />
@@ -424,7 +439,7 @@
         </div>
         <div class="reveal delay-100">
           <span class="section-kicker">06 / Quem faz</span>
-          <h2>Os três apoios não vieram de uma tese. Vieram de ver onde os sistemas travam.</h2>
+          <h2>Os três apoios vieram de ver onde as operações travam.</h2>
           <p>
             Antes de fundar a Delvechio Tech, Thiago passou por mais de 50
             implementações de SDR com IA, manteve de 20 a 30 workflows ativos em
@@ -447,25 +462,25 @@
             onde está o buraco — mesmo que você decida tapar sozinho.
           </p>
           <div class="hero-actions">
-            <a class="button primary beam-button glow-on-hover" href="diagnostico/">
-              Quero o diagnóstico gratuito
-            </a>
-            <a class="button secondary" href="mailto:contato@delvechio.tech">Enviar e-mail</a>
+            <a class="button primary beam-button glow-on-hover" href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Agendar diagnóstico gratuito</a>
+            <a class="button secondary" href="https://wa.me/5519991567756?text=Ol%C3%A1%2C%20Thiago.%20Quero%20o%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noreferrer">Prefiro falar no WhatsApp</a>
           </div>
+          <p class="cta-note">Você escolhe o horário direto na minha agenda. Videochamada de 30 minutos.</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <img src="assets/logos/logo-horizontal.svg" alt="Delvechio Tech" />
+      <img src="assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" />
       <p>Ser encontrado. Responder. Fazer voltar.</p>
       <div>
+        <a href="diagnostico/">Diagnóstico</a>
+        <a href="templates/">Templates</a>
         <a href="https://instagram.com/delvechio.tech" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="https://blog.delvechio.tech" target="_blank" rel="noreferrer">Blog</a>
         <a href="mailto:contato@delvechio.tech">contato@delvechio.tech</a>
       </div>
     </footer>
 
-    <script src="script.js?v=20261118"></script>
+    <script src="script.js?v=20261210"></script>
   </body>
 </html>
