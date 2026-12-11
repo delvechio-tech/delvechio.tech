@@ -1,6 +1,10 @@
 # Rastreamento do Site Delvechio Tech
 
-Atualizado em 2026-06-24.
+Atualizado em 2026-12-10.
+
+**Status:** contêiner GTM publicado na versão 2 (10/12/2026). Até então as tags existiam só no espaço de trabalho e nunca tinham sido publicadas, por isso o GA4 não recebia nada.
+
+O Search Console (propriedade `https://delvechio.tech/`) foi verificado pelo GTM em 10/12/2026: não remover o snippet do GTM das páginas.
 
 ## IDs oficiais
 
@@ -18,7 +22,7 @@ O snippet principal do GTM foi instalado no topo do `<head>` e o snippet `noscri
 
 - `/index.html`
 - `/clinicas/index.html`
-- `/imobiliarias/index.html`
+- `/diagnostico/index.html`
 - `/agente-ia/index.html`
 - `/pequenas-empresas/index.html`
 - `/templates/index.html`
@@ -48,7 +52,21 @@ Campos enviados:
 - `lead_intent`: `diagnostico`
 - `page_path`: caminho da página atual
 
-## Configuração recomendada dentro do GTM
+### `click_agendamento`
+
+Disparado em qualquer clique para a página de agendamento do Google Agenda (`calendar.app.google`). Vem junto com `generate_lead` com `lead_source: agenda`.
+
+### `diagnostico_formulario_enviado`
+
+Disparado quando o formulário de 8 perguntas do `/diagnostico/` é enviado pelo WhatsApp.
+
+## Tags publicadas no GTM
+
+- `GA4 - Google Tag - Todas as páginas`: visitas (page_view) em todo o site
+- `GA4 - Evento - Click WhatsApp`: evento `click_whatsapp`
+- `GA4 - Evento - Agendamento, lead e formulário`: envia `click_agendamento`, `generate_lead` e `diagnostico_formulario_enviado` com o próprio nome do evento
+
+## Configuração recomendada dentro do GTM (original)
 
 1. Criar uma tag GA4 com o ID `G-0Y45T4006P`.
 2. Disparar a tag GA4 em todas as páginas.
