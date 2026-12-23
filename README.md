@@ -1,18 +1,24 @@
 # Site Delvechio Tech
 
-Primeira versao estatica do site principal `delvechio.tech`.
+Site estático de `delvechio.tech` (HTML, CSS e JS, sem etapa de build), servido por nginx.
 
-## Arquivos
+## Páginas
 
-- `index.html`: estrutura da landing page.
-- `styles.css`: identidade visual, responsividade e layout.
-- `script.js`: menu mobile e comportamento do header.
-- `assets/`: logos e favicon oficiais copiados do MIV.
+- `/`: os três apoios (Presença, Resposta e Retorno), método e quem faz
+- `/diagnostico/`: página principal de conversão, com agenda, formulário e perguntas frequentes
+- `/clinicas/`, `/pequenas-empresas/`, `/agente-ia/`: páginas por público e serviço
+- `/templates/`: estilos de site e landing page
+- `404.html`: página não encontrada
 
-## Direção
+## Outros arquivos
 
-O site apresenta a Delvechio Tech como uma empresa de tecnologia aplicada a
-presença, aquisição e atendimento, com foco inicial em clínicas e corretores /
-imobiliárias.
+- `styles.css` e `script.js`: visual, menu, animações e eventos de rastreamento
+- `nginx.conf`: redirecionamentos, cache, compressão e cabeçalhos
+- `llms.txt`, `robots.txt`, `sitemap.xml`: buscadores e IAs
+- `docs/tracking-tags.md`: GTM, GA4 e eventos
 
-CTA principal: Solicitar Diagnóstico Digital via WhatsApp.
+## Publicação
+
+1. Ao mudar `styles.css` ou `script.js`, atualizar o `?v=` em todos os HTML.
+2. Enviar para a branch `main`.
+3. Na stack do Portainer, usar "Pull and redeploy".

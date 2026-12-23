@@ -58,7 +58,7 @@ Disparado em qualquer clique para a página de agendamento do Google Agenda (`ca
 
 ### `diagnostico_formulario_enviado`
 
-Disparado quando o formulário de 8 perguntas do `/diagnostico/` é enviado pelo WhatsApp.
+Disparado quando o formulário de 8 perguntas do `/diagnostico/` é enviado pelo WhatsApp. Vem junto com `generate_lead` com `lead_source: formulario`. Quem envia o formulário e depois clica para agendar gera dois `generate_lead` (um `formulario`, um `agenda`).
 
 ## Tags publicadas no GTM
 
