@@ -1,8 +1,8 @@
 # Rastreamento do Site Delvechio Tech
 
-Atualizado em 2026-12-10.
+Atualizado em 2026-12-23.
 
-**Status:** contêiner GTM publicado na versão 2 (10/12/2026). Até então as tags existiam só no espaço de trabalho e nunca tinham sido publicadas, por isso o GA4 não recebia nada.
+**Status:** contêiner GTM publicado na versão 3 (23/12/2026). Antes da versão 2 (10/12/2026) as tags existiam só no espaço de trabalho e nunca tinham sido publicadas, por isso o GA4 não recebia nada.
 
 O Search Console (propriedade `https://delvechio.tech/`) foi verificado pelo GTM em 10/12/2026: não remover o snippet do GTM das páginas.
 
@@ -65,6 +65,19 @@ Disparado quando o formulário de 8 perguntas do `/diagnostico/` é enviado pelo
 - `GA4 - Google Tag - Todas as páginas`: visitas (page_view) em todo o site
 - `GA4 - Evento - Click WhatsApp`: evento `click_whatsapp`
 - `GA4 - Evento - Agendamento, lead e formulário`: envia `click_agendamento`, `generate_lead` e `diagnostico_formulario_enviado` com o próprio nome do evento
+
+## Publicado na versão 3 do GTM (23/12/2026)
+
+- Variáveis da camada de dados: `DLV - lead_source`, `DLV - lead_intent`, `DLV - click_text`, `DLV - whatsapp_destination`
+- `GA4 - Evento - Click WhatsApp`: `click_text`, `page_path`, `lead_intent` e `whatsapp_destination` com valor
+- `GA4 - Evento - Agendamento, lead e formulário`: envia `lead_source`, `lead_intent` e `page_path`
+
+## Configuração do GA4 (23/12/2026)
+
+- Evento principal: `generate_lead`. `click_agendamento` fica só para análise, para não contar em dobro.
+- Dimensões de evento: `Origem do lead` (`lead_source`) e `Interesse do lead` (`lead_intent`)
+- Retenção de dados de 14 meses e vínculo com o Search Console
+- Regra de tráfego interno publicada na tag do Google. O filtro do GA4 continua em "Teste", então essas visitas ainda contam.
 
 ## Configuração recomendada dentro do GTM (original)
 
