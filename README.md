@@ -4,7 +4,9 @@ Site estático de `delvechio.tech` (HTML, CSS e JS, sem etapa de build), servido
 
 ## Páginas
 
-- `/`: os três apoios (Presença, Resposta e Retorno), método e quem faz
+- `/`: CRM, sites, outras soluções, como funciona, resumo do portfólio, três apoios e quem faz
+- `/portfolio/`: trabalhos feitos e em andamento
+- `/privacidade/`: política de privacidade do site (a do app Garras fica em `/garras/privacidade/` e é mantida no projeto dele)
 - `/diagnostico/`: página principal de conversão, com agenda, formulário e perguntas frequentes
 - `/clinicas/`, `/pequenas-empresas/`, `/agente-ia/`: páginas por público e serviço
 - `/templates/`: estilos de site e landing page

@@ -64,6 +64,7 @@ const setupMobileMenu = () => {
 
 
 const pushTrackingEvent = (payload) => {
+  if (!window.dtMedindo) return;
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push(payload);
 };
@@ -133,6 +134,87 @@ const setupTrackingEvents = () => {
   });
 };
 
+/* Aviso de cookies: a medição do Google só carrega depois do "Aceitar".
+   A escolha fica no navegador por 12 meses. */
+const COOKIES_CHAVE = "dt-cookies";
+const COOKIES_VALIDADE = 365 * 24 * 60 * 60 * 1000;
+
+const lerEscolhaCookies = () => {
+  try {
+    const salvo = JSON.parse(localStorage.getItem(COOKIES_CHAVE));
+    return salvo && Date.now() - salvo.data < COOKIES_VALIDADE ? salvo.escolha : null;
+  } catch {
+    return null;
+  }
+};
+
+const guardarEscolhaCookies = (escolha) => {
+  try {
+    localStorage.setItem(COOKIES_CHAVE, JSON.stringify({ escolha, data: Date.now() }));
+  } catch {
+    /* navegador sem armazenamento: o aviso volta na próxima página */
+  }
+};
+
+const apagarCookiesDeMedicao = () => {
+  const dominio = window.location.hostname.replace(/^www\./, "");
+  document.cookie.split(";").forEach((item) => {
+    const nome = item.split("=")[0].trim();
+    if (!/^_(ga|gid|gat|gcl)/.test(nome)) return;
+    ["", `; domain=${dominio}`, `; domain=.${dominio}`].forEach((onde) => {
+      document.cookie = `${nome}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${onde}`;
+    });
+  });
+};
+
+const iniciarMedicao = () => {
+  if (typeof window.dtMedir !== "function") return;
+  if (document.readyState === "complete") window.dtMedir();
+  else window.addEventListener("load", window.dtMedir, { once: true });
+};
+
+const setupCookies = () => {
+  if (typeof window.dtMedir !== "function") return;
+
+  const raiz = (document.querySelector(".brand")?.getAttribute("href") || "").startsWith("..") ? "../" : "";
+  const aviso = document.createElement("section");
+  aviso.className = "cookies";
+  aviso.hidden = true;
+  aviso.setAttribute("aria-label", "Aviso de cookies");
+  aviso.innerHTML = `
+    <p>Usamos cookies para entender como o site é visitado e melhorar a página. Você escolhe. <a href="${raiz}privacidade/">Saiba mais</a></p>
+    <div class="cookies-botoes">
+      <button type="button" data-escolha="sim">Aceitar</button>
+      <button type="button" data-escolha="nao">Recusar</button>
+    </div>`;
+  document.body.append(aviso);
+
+  aviso.addEventListener("click", (event) => {
+    const escolha = event.target.closest("[data-escolha]")?.dataset.escolha;
+    if (!escolha) return;
+    guardarEscolhaCookies(escolha);
+    aviso.hidden = true;
+    if (escolha === "sim") {
+      iniciarMedicao();
+    } else {
+      const estavaMedindo = window.dtMedindo;
+      apagarCookiesDeMedicao();
+      if (estavaMedindo) window.location.reload();
+    }
+  });
+
+  document.querySelectorAll("[data-cookies-abrir]").forEach((botao) => {
+    botao.addEventListener("click", () => {
+      aviso.hidden = false;
+      aviso.querySelector("button").focus();
+    });
+  });
+
+  const escolha = lerEscolhaCookies();
+  if (escolha === "sim") iniciarMedicao();
+  else if (escolha !== "nao") aviso.hidden = false;
+};
+
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -141,14 +223,14 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("hero-title")?.classList.add("reveal-active");
   }
 
-  setTimeout(() => header?.classList.add("loaded"), 100);
-  setTimeout(revealHeroTitle, 450);
+  revealHeroTitle();
 
   updateHeader();
   setupScrollReveal();
   setupFlashlightCards();
   setupMobileMenu();
   setupTrackingEvents();
+  setupCookies();
 });
 
 window.addEventListener("scroll", updateHeader, { passive: true });

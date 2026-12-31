@@ -1,15 +1,20 @@
 # Delvechio Tech
 
-> Estúdio de Campinas (SP) que organiza negócios que dependem de cliente em três apoios: Presença (ser encontrado), Resposta (não perder quem chega) e Retorno (fazer o cliente voltar). Fundado e conduzido por Thiago Delvechio, especialista em automação com IA. Atende em Campinas e região presencialmente, e no Brasil todo de forma remota.
+> Soluções digitais para empresas, de Campinas (SP). O forte é a criação de sites e a implantação de CRM. Também faz painéis de indicadores, aplicativos web e de celular e marketing digital. Fundada e conduzida por Thiago Delvechio. Atende em Campinas e região presencialmente, e no Brasil todo de forma remota.
 
 Assinatura: "Ser encontrado. Responder. Fazer voltar."
 
 ## O que faz
 
-- Presença: posicionamento e identidade visual, site e landing page, Google Perfil da Empresa, tráfego pago (Google e Meta), conteúdo, criativos e edição de vídeo.
-- Resposta: WhatsApp estruturado, implantação de CRM (Kommo), automações em n8n, agentes de IA que atendem, qualificam e agendam pelo WhatsApp, treinamento da equipe.
-- Retorno: régua de retenção e reativação, lembretes e pós-atendimento, relatórios e painéis de acompanhamento.
-- Execução técnica para agências: CRM, automação e integrações, em canal próprio.
+- Criação de sites: textos claros, boa leitura no celular, WhatsApp conectado e estrutura preparada para o Google.
+- Implantação de CRM (Kommo ou sob medida): etapas de venda, WhatsApp conectado, automações e equipe treinada. Inclui, quando faz sentido, atendimento automático no WhatsApp fora do horário.
+- Painéis e indicadores: os números do negócio em uma tela.
+- Aplicativos web e de celular sob medida.
+- Marketing digital: anúncios no Google e na Meta, conteúdo e vídeo.
+
+## Como contrata
+
+Primeiro a implantação, com escopo, prazo e valor combinados. Depois, manutenção mensal com suporte, ajustes e pequenas melhorias.
 
 ## Para quem
 
@@ -21,7 +26,8 @@ Diagnóstico gratuito de 30 minutos por videochamada, sem proposta na mesma conv
 
 ## Páginas
 
-- [Início](https://delvechio.tech/): os três apoios, método e quem faz
+- [Início](https://delvechio.tech/): CRM, sites, como funciona e quem faz
+- [Portfólio](https://delvechio.tech/portfolio/): trabalhos feitos e em andamento
 - [Diagnóstico gratuito](https://delvechio.tech/diagnostico/): como funciona, perguntas que fazemos e perguntas frequentes
 - [Clínicas](https://delvechio.tech/clinicas/): os três apoios aplicados a clínicas
 - [Pequenas empresas](https://delvechio.tech/pequenas-empresas/): para loja, oficina, escritório e consultório
@@ -33,3 +39,5 @@ Diagnóstico gratuito de 30 minutos por videochamada, sem proposta na mesma conv
 - E-mail: contato@delvechio.tech
 - WhatsApp: +55 19 99156-7756
 - Instagram: https://instagram.com/delvechio.tech
+- LinkedIn: https://www.linkedin.com/in/thiagodelvechio/
+- Política de privacidade: https://delvechio.tech/privacidade/

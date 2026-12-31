@@ -3,13 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Google Tag Manager: só carrega depois do "Aceitar" no aviso de cookies -->
     <script>
+      window.dtMedir=function(){if(window.dtMedindo)return;window.dtMedindo=true;window.dataLayer=[];
       (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
       new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
       j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
       })(window,document,'script','dataLayer','GTM-WDCNVPF5');
+      };
     </script>
+    <!-- End Google Tag Manager -->
     <title>Diagnóstico gratuito de 30 minutos em Campinas | Delvechio Tech</title>
     <meta name="description" content="Em 30 minutos descobrimos qual dos três apoios está faltando no seu negócio: ser encontrado, responder quem chega ou fazer o cliente voltar. Gratuito, sem compromisso, em Campinas e online." />
     <link rel="canonical" href="https://delvechio.tech/diagnostico/" />
@@ -17,14 +21,13 @@
     <meta property="og:description" content="Descubra qual dos três apoios está faltando no seu negócio. Trinta minutos, sem compromisso." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://delvechio.tech/diagnostico/" />
-    <meta property="og:image" content="https://delvechio.tech/assets/og/delvechio-tech-og.png" />
+    <meta property="og:image" content="https://delvechio.tech/assets/og/delvechio-tech-og-2027.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#090909" />
     <link rel="icon" href="../assets/favicons/favicon.ico" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20261210" />
+    <link rel="preload" href="../assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles.css?v=20261231" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,12 +116,11 @@
     </script>
   </head>
   <body>
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WDCNVPF5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <header class="site-header nav-load" data-header>
+    <header class="site-header" data-header>
       <nav class="desktop-nav left" aria-label="Navegação principal">
-        <a href="../#apoios">Os três apoios</a>
-        <a href="../clinicas/">Clínicas</a>
-        <a href="../pequenas-empresas/">Pequenas empresas</a>
+        <a href="../#crm">CRM</a>
+        <a href="../#sites">Sites</a>
+        <a href="../portfolio/">Portfólio</a>
       </nav>
 
       <a class="brand" href="../" aria-label="Delvechio Tech">
@@ -126,8 +128,8 @@
       </a>
 
       <nav class="desktop-nav right" aria-label="Links secundários">
-        <a href="../agente-ia/">Agente IA</a>
-        <a href="../templates/">Templates</a>
+        <a href="../clinicas/">Clínicas</a>
+        <a href="../pequenas-empresas/">Pequenas empresas</a>
         <a href="../diagnostico/">Diagnóstico</a>
       </nav>
 
@@ -137,12 +139,12 @@
     </header>
 
     <nav class="mobile-nav" id="mobile-menu" data-mobile-menu aria-label="Navegação mobile">
-      <a href="../">Home</a>
-      <a href="../#apoios">Os três apoios</a>
+      <a href="../">Início</a>
+      <a href="../#crm">CRM</a>
+      <a href="../#sites">Sites</a>
+      <a href="../portfolio/">Portfólio</a>
       <a href="../clinicas/">Clínicas</a>
       <a href="../pequenas-empresas/">Pequenas empresas</a>
-      <a href="../agente-ia/">Agente IA</a>
-      <a href="../templates/">Templates</a>
       <a href="../diagnostico/">Diagnóstico</a>
       <a href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Agendar diagnóstico</a>
     </nav>
@@ -419,17 +421,31 @@
     </main>
 
     <footer class="site-footer">
-      <img src="../assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" />
-      <p>Ser encontrado. Responder. Fazer voltar.</p>
-      <div>
-        <a href="../diagnostico/">Diagnóstico</a>
-        <a href="../templates/">Templates</a>
-        <a href="https://instagram.com/delvechio.tech" target="_blank" rel="noreferrer">Instagram</a>
+      <div class="footer-marca">
+        <img src="../assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" loading="lazy" />
+        <p>Ser encontrado. Responder. Fazer voltar.</p>
+      </div>
+      <nav class="footer-links" aria-label="Rodapé">
+        <a href="../#crm">CRM</a>
+        <a href="../#sites">Sites</a>
+        <a href="../portfolio/">Portfólio</a>
+        <a href="../agente-ia/">Atendimento no WhatsApp</a>
+        <a href="../templates/">Modelos de site</a>
+        <a href="../diagnostico/">Diagnóstico gratuito</a>
+      </nav>
+      <div class="footer-links">
         <a href="mailto:contato@delvechio.tech">contato@delvechio.tech</a>
+        <a href="https://wa.me/5519991567756" target="_blank" rel="noopener">WhatsApp (19) 99156-7756</a>
+        <a href="https://instagram.com/delvechio.tech" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/thiagodelvechio/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="footer-legal">
+        <p>Thiago Delvechio Marketing e Tecnologia Ltda · CNPJ 62.978.094/0001-25 · Campinas/SP</p>
+        <p><a href="../privacidade/">Política de privacidade</a> <button type="button" data-cookies-abrir>Preferências de cookies</button></p>
       </div>
     </footer>
 
-    <script src="../script.js?v=20261210"></script>
+    <script src="../script.js?v=20261231"></script>
     <script>
       (function(){
         var f=document.getElementById('form-diagnostico');

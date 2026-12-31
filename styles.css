@@ -1,3 +1,18 @@
+/* Letras guardadas no próprio site (antes vinham do Google) */
+@font-face {
+  font-family: Inter;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/inter.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Sora;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("assets/fonts/sora.woff2") format("woff2");
+}
+
 :root {
   --orange: #f97316;
   --orange-dark: #c9500a;
@@ -2069,3 +2084,142 @@ h2,
 @media (max-width: 1080px) {
   .site-header .menu-button { justify-self: end; width: auto; }
 }
+
+/* ===== Novo foco: sites e CRM (31/12/2026) ===== */
+h1.hero-solucoes {
+  max-width: 1080px;
+  margin-inline: auto;
+  font-size: clamp(2.6rem, 5.6vw, 5.1rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.hero:has(.hero-solucoes) { min-height: min(100vh, 860px); padding-bottom: 110px; }
+
+.forte {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.forte + .forte { padding-top: 0; }
+.forte-invertido .forte-texto { order: 2; }
+.forte-texto h2 { margin-top: 18px; text-wrap: balance; }
+.forte-texto p { margin: 24px 0 0; color: var(--muted); font-size: 1.05rem; line-height: 1.7; }
+
+.forte-lista { display: grid; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
+.forte-lista li { position: relative; padding-left: 26px; color: rgba(245, 245, 245, 0.86); line-height: 1.5; }
+.forte-lista li::before {
+  position: absolute;
+  top: 0.5em;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  content: "";
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.forte-imagem { margin: 0; }
+.forte-imagem img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 18px; }
+.forte-imagem figcaption { margin-top: 12px; color: rgba(245, 245, 245, 0.62); font-size: 0.88rem; line-height: 1.5; }
+
+.method-rail-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.method-panel > .section { padding-top: 0; padding-bottom: 0; }
+.method-rail-3 .method-card { min-height: 0; }
+
+.prova-botao { margin-top: 32px; }
+
+.apoios-lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 0; }
+.apoios-lista > div { padding-top: 18px; border-top: 1px solid var(--line-hot); }
+.apoios-lista dt { font-family: Sora, Inter, sans-serif; font-size: 1.2rem; font-weight: 700; }
+.apoios-lista dd { margin: 10px 0 0; color: var(--muted); line-height: 1.65; }
+
+/* Portfólio */
+.caso-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.caso { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 24px; background: rgba(23, 23, 23, 0.6); scroll-margin-top: 110px; }
+.caso > img { width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+.caso-corpo { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: clamp(22px, 2.6vw, 32px); }
+.caso h3 { font-size: var(--fs-h3); line-height: 1.15; letter-spacing: -0.02em; }
+.caso-setor { margin: 8px 0 0; color: rgba(245, 245, 245, 0.66); font-size: 0.95rem; line-height: 1.5; }
+.caso ul { display: grid; gap: 10px; margin: 20px 0 0; padding: 0 0 0 18px; color: rgba(245, 245, 245, 0.82); line-height: 1.55; }
+.caso li::marker { color: var(--orange); }
+.caso .tag { margin-bottom: 16px; }
+.caso .card-link { margin-top: auto; padding-top: 22px; }
+.caso-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Página de texto (privacidade) */
+.texto-legal { max-width: 760px; margin: 0 auto; padding: 160px 24px 96px; }
+.texto-legal h1 { margin: 16px 0 0; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; }
+.texto-legal h2 { margin: 44px 0 0; font-size: 1.4rem; line-height: 1.25; letter-spacing: -0.02em; }
+.texto-legal p,
+.texto-legal li { color: rgba(245, 245, 245, 0.78); font-size: 1.02rem; line-height: 1.7; }
+.texto-legal p { margin: 14px 0 0; }
+.texto-legal ul { display: grid; gap: 10px; margin: 14px 0 0; padding-left: 20px; }
+.texto-legal a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Rodapé com dados da empresa */
+.site-footer { grid-template-columns: 1.2fr 1fr 1fr; gap: 36px; align-items: start; padding-top: 56px; }
+.site-footer .footer-marca { display: block; }
+.site-footer .footer-marca p { margin-top: 18px; }
+.site-footer .footer-links { display: grid; justify-content: start; gap: 4px; color: rgba(245, 245, 245, 0.72); font-size: 0.92rem; font-weight: 600; }
+.site-footer .footer-links a { padding: 6px 0; }
+.site-footer .footer-legal { display: flex; flex-wrap: wrap; grid-column: 1 / -1; justify-content: space-between; gap: 12px 28px; padding-top: 22px; border-top: 1px solid var(--line); font-weight: 400; }
+.footer-legal p { color: rgba(245, 245, 245, 0.62); font-size: 0.85rem; }
+.footer-legal a,
+.footer-legal button { padding: 6px 0; border: 0; color: rgba(245, 245, 245, 0.8); background: none; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.footer-legal button { margin-left: 16px; }
+
+/* Aviso de cookies */
+.cookies {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  width: min(420px, calc(100vw - 36px));
+  padding: 20px;
+  border: 1px solid rgba(245, 245, 245, 0.18);
+  border-radius: 18px;
+  background: #171717;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
+}
+.cookies[hidden] { display: none; }
+.cookies p { margin: 0; color: rgba(245, 245, 245, 0.86); font-size: 0.95rem; line-height: 1.55; }
+.cookies p a { text-decoration: underline; text-underline-offset: 3px; }
+.cookies-botoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.cookies-botoes button { min-height: 46px; border: 1px solid rgba(245, 245, 245, 0.32); border-radius: 999px; color: var(--white); background: transparent; font: 700 0.95rem Inter, Arial, sans-serif; cursor: pointer; }
+.cookies-botoes button:hover { border-color: var(--orange); }
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+
+@media (max-width: 1080px) {
+  .caso-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-footer { grid-template-columns: 1fr 1fr; }
+  .site-footer .footer-marca { grid-column: 1 / -1; }
+}
+
+@media (max-width: 860px) {
+  .forte { grid-template-columns: 1fr; }
+  .forte-invertido .forte-texto { order: 0; }
+  .method-rail-3,
+  .apoios-lista,
+  .caso-grid,
+  .caso-grid-3 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  h1.hero-title.hero-solucoes { font-size: clamp(2.2rem, 10vw, 3rem); }
+  .hero:has(.hero-solucoes) { min-height: 0; padding: 124px 18px 72px; }
+  .texto-legal { padding: 124px 18px 72px; }
+}
+
+@media (max-width: 480px) {
+  .site-footer { grid-template-columns: 1fr; gap: 24px; }
+  .footer-legal button { margin-left: 0; }
+}
+
+.page-hero-inner.portfolio-hero { grid-template-columns: 1fr; }
+.section.secao-junta { padding-top: 0; }

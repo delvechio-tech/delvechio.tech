@@ -3,38 +3,36 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Google Tag Manager -->
+    <!-- Google Tag Manager: só carrega depois do "Aceitar" no aviso de cookies -->
     <script>
+      window.dtMedir=function(){if(window.dtMedindo)return;window.dtMedindo=true;window.dataLayer=[];
       (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
       new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
       j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
       })(window,document,'script','dataLayer','GTM-WDCNVPF5');
+      };
     </script>
     <!-- End Google Tag Manager -->
-    <title>Automação de atendimento, CRM e sites em Campinas | Delvechio Tech</title>
+    <title>Criação de sites e implantação de CRM em Campinas | Delvechio Tech</title>
     <meta
       name="description"
-      content="Todo negócio que depende de cliente se apoia em três coisas: ser encontrado, responder quem chega e fazer o cliente voltar. Diagnóstico gratuito em Campinas e online."
+      content="Criação de sites e implantação de CRM para empresas em Campinas e em todo o Brasil. Também painéis de indicadores e aplicativos. Diagnóstico gratuito de 30 minutos."
     />
-    <meta property="og:title" content="Delvechio Tech | Ser encontrado. Responder. Fazer voltar." />
+    <meta property="og:title" content="Delvechio Tech | Soluções digitais para sua empresa" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Delvechio Tech" />
-    <meta property="og:description" content="Ser encontrado. Responder. Fazer voltar." />
+    <meta property="og:description" content="Criação de sites e implantação de CRM, com painéis e aplicativos quando a empresa precisa." />
     <link rel="canonical" href="https://delvechio.tech/" />
-    <meta property="og:image" content="https://delvechio.tech/assets/og/delvechio-tech-og.png" />
+    <meta property="og:image" content="https://delvechio.tech/assets/og/delvechio-tech-og-2027.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://delvechio.tech/" />
     <meta name="theme-color" content="#090909" />
     <link rel="icon" href="assets/favicons/favicon.ico" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=20261210" />
+    <link rel="preload" href="assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=20261231" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,7 +41,7 @@
   "name": "Delvechio Tech",
   "url": "https://delvechio.tech",
   "logo": "https://delvechio.tech/assets/logos/simbolo.svg",
-  "image": "https://delvechio.tech/assets/og/delvechio-tech-og.png",
+  "image": "https://delvechio.tech/assets/og/delvechio-tech-og-2027.png",
   "email": "contato@delvechio.tech",
   "telephone": "+55-19-99156-7756",
   "priceRange": "$$",
@@ -53,13 +51,16 @@
     "target": "https://calendar.app.google/UBWMXq5cbXeqn14w8"
   },
   "slogan": "Ser encontrado. Responder. Fazer voltar.",
-  "description": "A Delvechio Tech organiza negócios em três apoios: Presença, Resposta e Retorno. Diagnostica qual está faltando e constrói o que falta: site, tráfego, CRM, automação, agentes de IA e retenção.",
+  "description": "Soluções digitais para empresas: criação de sites, implantação de CRM, painéis de indicadores e aplicativos web e de celular, com implantação e manutenção mensal.",
   "founder": {
     "@type": "Person",
     "name": "Thiago Delvechio",
-    "jobTitle": "Especialista em automação com IA",
+    "jobTitle": "Fundador da Delvechio Tech",
     "@id": "https://delvechio.tech/#thiago",
-    "image": "https://delvechio.tech/assets/photos/thiago-delvechio.webp"
+    "image": "https://delvechio.tech/assets/photos/thiago-delvechio.webp",
+    "sameAs": [
+      "https://www.linkedin.com/in/thiagodelvechio/"
+    ]
   },
   "address": {
     "@type": "PostalAddress",
@@ -85,44 +86,64 @@
     "https://instagram.com/delvechio.tech"
   ],
   "knowsAbout": [
-    "automação de atendimento",
-    "CRM",
-    "agentes de IA no WhatsApp",
-    "tráfego pago",
+    "implantação de CRM",
     "criação de sites",
-    "retenção de clientes",
-    "relatórios e dashboards"
+    "painéis e indicadores",
+    "aplicativos web e de celular",
+    "atendimento no WhatsApp",
+    "automação de processos",
+    "marketing digital"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "Os três apoios",
+    "name": "Soluções digitais",
     "itemListElement": [
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Presença",
-          "description": "Ser encontrado por quem já procura: site, página de captação, Google Meu Negócio, tráfego pago, conteúdo e vídeo."
+          "name": "Implantação de CRM",
+          "description": "Etapas de atendimento, WhatsApp conectado e equipe treinada, para nenhum contato ficar esquecido.",
+          "url": "https://delvechio.tech/#crm"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Resposta",
-          "description": "Responder rápido sem perder ninguém: WhatsApp estruturado, CRM implementado e agentes de IA."
+          "name": "Criação de sites",
+          "description": "Site com textos claros, boa leitura no celular, WhatsApp conectado e estrutura preparada para o Google.",
+          "url": "https://delvechio.tech/#sites"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Retorno",
-          "description": "Fazer voltar quem já comprou: régua de retenção, reativação e pós-atendimento."
+          "name": "Painéis e indicadores",
+          "description": "Os números do negócio reunidos em uma tela."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Aplicativos web e de celular",
+          "description": "Aplicativo sob medida para quando uma planilha ou um sistema pronto não resolve."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Manutenção mensal",
+          "description": "Suporte, ajustes e pequenas melhorias do que foi implantado."
         }
       }
     ]
-  }
+  },
+  "legalName": "Thiago Delvechio Marketing e Tecnologia Ltda",
+  "taxID": "62.978.094/0001-25"
 }
     </script>
     <script type="application/ld+json">
@@ -140,17 +161,11 @@
     </script>
   </head>
   <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript>
-      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WDCNVPF5"
-        height="0" width="0" style="display:none;visibility:hidden"></iframe>
-    </noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    <header class="site-header nav-load" data-header>
+    <header class="site-header" data-header>
       <nav class="desktop-nav left" aria-label="Navegação principal">
-        <a href="#apoios">Os três apoios</a>
-        <a href="clinicas/">Clínicas</a>
-        <a href="pequenas-empresas/">Pequenas empresas</a>
+        <a href="#crm">CRM</a>
+        <a href="#sites">Sites</a>
+        <a href="portfolio/">Portfólio</a>
       </nav>
 
       <a class="brand" href="#top" aria-label="Delvechio Tech">
@@ -158,8 +173,8 @@
       </a>
 
       <nav class="desktop-nav right" aria-label="Links secundários">
-        <a href="agente-ia/">Agente IA</a>
-        <a href="templates/">Templates</a>
+        <a href="clinicas/">Clínicas</a>
+        <a href="pequenas-empresas/">Pequenas empresas</a>
         <a href="diagnostico/">Diagnóstico</a>
       </nav>
 
@@ -169,12 +184,11 @@
     </header>
 
     <nav class="mobile-nav" id="mobile-menu" data-mobile-menu aria-label="Navegação mobile">
-      
-      <a href="#apoios">Os três apoios</a>
+      <a href="#crm">CRM</a>
+      <a href="#sites">Sites</a>
+      <a href="portfolio/">Portfólio</a>
       <a href="clinicas/">Clínicas</a>
       <a href="pequenas-empresas/">Pequenas empresas</a>
-      <a href="agente-ia/">Agente IA</a>
-      <a href="templates/">Templates</a>
       <a href="diagnostico/">Diagnóstico</a>
       <a href="https://calendar.app.google/UBWMXq5cbXeqn14w8" target="_blank" rel="noopener">Agendar diagnóstico</a>
     </nav>
@@ -185,51 +199,19 @@
         <div class="ambient ambient-two"></div>
 
         <div class="hero-inner">
-          <p class="eyebrow reveal delay-100">Para quem vive de cliente que chega · Campinas e Brasil</p>
-
-          <h1 class="hero-title" id="hero-title">
-            <span class="hero-linha">
-              <span class="text-reveal-wrapper">
-                <span class="text-reveal-content delay-200">Seu problema</span>
-              </span>
-            </span>
-            <span class="hero-linha">
-              <span class="text-reveal-wrapper">
-                <span class="text-reveal-content delay-300">não é marketing.</span>
-              </span>
-            </span>
-            <span class="hero-linha">
-              <span class="text-reveal-wrapper">
-                <span class="text-reveal-content delay-500 accent-text">É o que vem depois.</span>
-              </span>
-            </span>
+          <p class="eyebrow">Sites e CRM · Campinas e Brasil</p>
+          <h1 class="hero-title hero-solucoes" id="hero-title">
+            Soluções digitais para sua empresa <span class="accent-text">vender melhor e não perder cliente.</span>
           </h1>
-
-          <p class="lead reveal delay-700">
-            Você paga para aparecer, e aparece. Aí o contato chega às onze da
-            noite e ninguém responde. O cliente compra uma vez e some. Clínica,
-            loja, oficina ou escritório, todo negócio que depende de cliente se
-            apoia nas mesmas três coisas: ser encontrado, responder quem chega
-            e fazer voltar. A gente descobre qual está faltando e constrói.
+          <p class="lead">
+            Meu forte é criação de sites e implantação de CRM. O site apresenta
+            bem a sua empresa. O CRM organiza cada contato, do primeiro "oi"
+            até o cliente voltar.
           </p>
-
-          <div class="hero-actions reveal delay-700">
-            <a class="button primary beam-button glow-on-hover" href="diagnostico/">
-              Quero o diagnóstico gratuito
-            </a>
-            <a class="button secondary" href="#apoios">Ver os três apoios</a>
+          <div class="hero-actions">
+            <a class="button primary beam-button glow-on-hover" href="diagnostico/">Quero o diagnóstico gratuito</a>
+            <a class="button secondary" href="portfolio/">Ver trabalhos feitos</a>
           </div>
-
-          <div class="badges reveal delay-700" aria-label="Os três apoios">
-            <span>Presença</span>
-            <span>Resposta</span>
-            <span>Retorno</span>
-          </div>
-        </div>
-
-        <div class="scroll-indicator reveal delay-700">
-          <span>Role para explorar</span>
-          <i aria-hidden="true"></i>
         </div>
       </section>
 
@@ -248,180 +230,139 @@
         </div>
       </div>
 
-      <section class="section split-section" id="diagnostico">
-        <div class="section-kicker reveal">01 / O problema</div>
-        <div class="split-copy reveal delay-100">
-          <h2>A maioria investe para ser encontrada, e cai nas outras duas pernas.</h2>
-        </div>
-        <div class="split-text reveal delay-200">
+      <section class="section forte" id="crm">
+        <div class="forte-texto reveal">
+          <span class="section-kicker">01 / Implantação de CRM</span>
+          <h2>Nenhum contato esquecido.</h2>
           <p>
-            Anúncio, site, Instagram, Google. Tudo isso serve para uma coisa só:
-            fazer o telefone tocar. E funciona. O problema aparece depois:
-            a mensagem que chega no sábado e é respondida na segunda, o contato
-            que ninguém anotou, o paciente que atendeu uma vez e nunca mais
-            apareceu.
+            O CRM reúne seus contatos em um só lugar e mostra quem chegou, em
+            que etapa está e quem precisa de retorno. Eu monto as etapas,
+            conecto o WhatsApp e treino sua equipe.
           </p>
+          <ul class="forte-lista">
+            <li>Etapas de venda com o jeito da sua empresa</li>
+            <li>WhatsApp conectado, com o histórico guardado</li>
+            <li>Lembrete de quem está esperando resposta</li>
+            <li>Equipe treinada para usar no dia a dia</li>
+          </ul>
           <p>
-            Não é falta de cliente chegando. É o que acontece com quem chega.
-            Por isso começamos sempre por um diagnóstico: descobrir qual das
-            três pernas está faltando, antes de gastar dinheiro na errada.
+            Se fizer sentido, um atendimento automático responde à noite, no
+            fim de semana e no feriado.
           </p>
+          <a class="card-link compact" href="agente-ia/">Ver o atendimento no WhatsApp</a>
         </div>
+        <figure class="forte-imagem reveal delay-100">
+          <img src="assets/portfolio/crm-funil.webp" alt="Tela de um CRM com os contatos organizados em colunas, uma para cada etapa da venda" width="1200" height="676" loading="lazy" decoding="async" />
+          <figcaption>CRM sob medida que eu desenvolvi. Nomes e dados foram retirados.</figcaption>
+        </figure>
       </section>
 
-      <section class="section niches" id="apoios">
-        <div class="section-title reveal">
-          <span class="section-kicker">02 / Os três apoios</span>
-          <h2>Negócio não cai por falta de cliente. Cai por falta de apoio.</h2>
+      <section class="section forte forte-invertido" id="sites">
+        <div class="forte-texto reveal">
+          <span class="section-kicker">02 / Criação de sites</span>
+          <h2>Um site que explica o que você faz e facilita o contato.</h2>
+          <p>
+            Quem chega precisa entender em poucos segundos o que você faz, para
+            quem é e como falar com você.
+          </p>
+          <ul class="forte-lista">
+            <li>Textos claros, escritos para quem compra</li>
+            <li>Boa leitura no celular</li>
+            <li>WhatsApp conectado</li>
+            <li>Estrutura preparada para o Google</li>
+          </ul>
+          <a class="card-link compact" href="templates/">Ver modelos de site</a>
         </div>
+        <figure class="forte-imagem reveal delay-100">
+          <img src="assets/portfolio/kayat.webp" alt="Página inicial do site do Instituto Kayat" width="960" height="600" loading="lazy" decoding="async" />
+          <figcaption>Site do Instituto Kayat, clínica em São Paulo.</figcaption>
+        </figure>
+      </section>
 
-        <div class="niche-grid apoios-grid">
-          <article class="niche-card flashlight-card reveal">
-            <span class="tag">Presença</span>
-            <h3>Ser encontrado por quem já procura.</h3>
-            <p>
-              Não é aparecer para todo mundo. É estar no lugar certo na hora em
-              que alguém decide resolver o problema que você resolve.
-            </p>
-            <ul>
-              <li>Site e página de captação</li>
-              <li>Google Meu Negócio e tráfego pago</li>
-              <li>Conteúdo, criativos e edição de vídeo</li>
-            </ul>
+      <section class="section solutions" id="solucoes">
+        <div class="section-title reveal">
+          <span class="section-kicker">03 / Também faço</span>
+          <h2>Quando a empresa precisa ir além do site e do CRM.</h2>
+        </div>
+        <div class="solution-grid">
+          <article class="solution-card flashlight-card reveal">
+            <span>Painéis</span>
+            <h3>Painéis e indicadores</h3>
+            <p>Os números do negócio em uma tela, para decidir sem caçar planilha.</p>
           </article>
-
-          <article class="niche-card flashlight-card reveal delay-100">
-            <span class="tag">Resposta</span>
-            <h3>Responder rápido, sem perder ninguém.</h3>
-            <p>
-              O contato chegou. A partir daqui é organização: quem responde,
-              em quanto tempo, com o quê, e onde isso fica registrado.
-            </p>
-            <ul>
-              <li>WhatsApp estruturado e fluxos de atendimento</li>
-              <li>CRM implementado e funcionando de verdade</li>
-              <li>Agentes de IA para o que não precisa de gente</li>
-            </ul>
+          <article class="solution-card flashlight-card reveal delay-100">
+            <span>Aplicativos</span>
+            <h3>Aplicativos web e de celular</h3>
+            <p>Quando uma planilha ou um sistema pronto não resolve. Exemplo: o app do Garras, para agendar serviços para pets.</p>
+            <a class="card-link compact" href="portfolio/#garras">Ver o app do Garras</a>
           </article>
-
-          <article class="niche-card flashlight-card reveal delay-200">
-            <span class="tag">Retorno</span>
-            <h3>Fazer voltar quem já comprou.</h3>
-            <p>
-              A perna que quase ninguém cuida. Quem já comprou é mais barato de
-              trazer de volta do que um desconhecido é de conquistar.
-            </p>
-            <ul>
-              <li>Régua de retenção e reativação</li>
-              <li>Lembretes, pós-atendimento e recorrência</li>
-              <li>Acompanhamento de quem sumiu</li>
-              <li>Relatórios e painéis do que está voltando</li>
-            </ul>
+          <article class="solution-card flashlight-card reveal delay-200">
+            <span>Marketing</span>
+            <h3>Marketing digital</h3>
+            <p>Anúncios, conteúdo e vídeo, para levar mais gente até você.</p>
           </article>
         </div>
       </section>
 
       <section class="method-panel" id="metodo">
         <div class="section section-title reveal">
-          <span class="section-kicker">03 / Método</span>
-          <h2>Diagnosticar antes de gastar.</h2>
+          <span class="section-kicker">04 / Como funciona</span>
+          <h2>Primeiro a implantação. Depois, a manutenção mensal.</h2>
         </div>
-
-        <div class="method-rail">
+        <div class="method-rail method-rail-3">
           <article class="method-card reveal">
             <span>01</span>
             <h3>Diagnóstico</h3>
-            <p>Descobrimos qual das três pernas está faltando, e qual custa mais caro hoje.</p>
+            <p>Uma conversa de 30 minutos, gratuita, para entender o que a sua empresa precisa resolver primeiro.</p>
           </article>
           <article class="method-card reveal delay-100">
             <span>02</span>
-            <h3>Estrutura</h3>
-            <p>Construímos a menor coisa capaz de resolver. Nada de pacote que você não vai usar.</p>
+            <h3>Implantação</h3>
+            <p>Projeto com escopo, prazo e valor combinados antes de começar.</p>
           </article>
           <article class="method-card reveal delay-200">
             <span>03</span>
-            <h3>Automação</h3>
-            <p>Tiramos do seu time o trabalho repetitivo. A automação não substitui ninguém.</p>
-          </article>
-          <article class="method-card reveal delay-300">
-            <span>04</span>
-            <h3>Evolução</h3>
-            <p>Acompanhamos o indicador combinado e ajustamos. Sem relatório que ninguém lê.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section solutions" id="solucoes">
-        <div class="section-title reveal">
-          <span class="section-kicker">04 / O que se constrói</span>
-          <h2>Você não precisa contratar tudo. Precisa começar pela perna que está faltando.</h2>
-        </div>
-
-        <div class="solution-grid">
-          <article class="solution-card flashlight-card reveal">
-            <span>Presença</span>
-            <h3>Posicionamento e identidade</h3>
-            <p>Definir o que você vende, para quem, e com que cara. Antes de fazer qualquer peça.</p>
-          </article>
-          <article class="solution-card flashlight-card reveal delay-100">
-            <span>Presença</span>
-            <h3>Site e landing page</h3>
-            <p>Página com texto que explica, formulário que funciona e WhatsApp conectado.</p>
-            <a class="card-link compact" href="templates/">Ver templates</a>
-          </article>
-          <article class="solution-card flashlight-card reveal delay-200">
-            <span>Presença</span>
-            <h3>Tráfego, criativos e vídeo</h3>
-            <p>Google e Meta, com criativo e edição. Depois que a base de conversão está pronta.</p>
-          </article>
-          <article class="solution-card flashlight-card reveal">
-            <span>Resposta</span>
-            <h3>CRM implementado</h3>
-            <p>Funil, campos, automações e o time treinado. CRM que ninguém usa não conta.</p>
-          </article>
-          <article class="solution-card flashlight-card reveal delay-100">
-            <span>Resposta</span>
-            <h3>Agentes de IA e automações</h3>
-            <p>Para o contato que chega fora de hora e para a tarefa que ninguém queria fazer.</p>
-            <a class="card-link compact" href="agente-ia/">Ver agente de IA</a>
-          </article>
-          <article class="solution-card flashlight-card reveal delay-200">
-            <span>Retorno</span>
-            <h3>Retenção e painéis</h3>
-            <p>O que acontece depois da venda: lembrete, reativação de quem sumiu e um painel simples para ver o que voltou.</p>
-            <a class="card-link compact" href="pequenas-empresas/">Ver pequenas empresas</a>
+            <h3>Manutenção mensal</h3>
+            <p>Suporte, ajustes e pequenas melhorias para tudo continuar funcionando.</p>
           </article>
         </div>
       </section>
 
       <section class="section" id="prova">
         <div class="section-title reveal">
-          <span class="section-kicker">05 / O que já está rodando</span>
-          <h2>Trabalho em andamento, dito sem exagero.</h2>
+          <span class="section-kicker">05 / Portfólio</span>
+          <h2>Trabalhos feitos e em andamento.</h2>
         </div>
         <div class="prova-grid">
           <article class="prova-card reveal">
-            <span>Presença</span>
-            <h3>Clínica em São Paulo</h3>
-            <p>Posicionamento, identidade, site, planos de assinatura e conteúdo. É o trabalho mais profundo em andamento hoje.</p>
+            <span>Site, marca e vídeo</span>
+            <h3>Instituto Kayat</h3>
+            <p>Site, identidade e vídeos para uma clínica de medicina avançada em São Paulo.</p>
           </article>
           <article class="prova-card reveal delay-100">
-            <span>Resposta</span>
-            <h3>Três implantações de CRM</h3>
-            <p>Funil, campos, automação e time treinado, executadas como parceiro técnico de uma agência.</p>
+            <span>Painel e anúncios</span>
+            <h3>Fortron</h3>
+            <p>Painel com os números financeiros dos clientes de um BPO, além da gestão de Google Ads.</p>
           </article>
           <article class="prova-card reveal delay-200">
-            <span>Presença</span>
-            <h3>Google Ads para um BPO financeiro</h3>
-            <p>Otimização de campanha e ajustes no site, com acompanhamento do que entra.</p>
+            <span>Aplicativo</span>
+            <h3>Garras</h3>
+            <p>Aplicativo para agendar passeio, banho, adestramento e hospedagem de pets. Em desenvolvimento.</p>
           </article>
         </div>
-        <p class="prova-nota reveal delay-200">
-          Nenhum destes é case publicado ainda: os indicadores estão sendo
-          medidos e os nomes dependem de autorização. Prefiro mostrar pouco e
-          verdadeiro a inventar número. Quando houver resultado documentado,
-          ele aparece aqui com nome e número.
-        </p>
+        <a class="button secondary prova-botao" href="portfolio/">Ver o portfólio completo</a>
+      </section>
+
+      <section class="section apoios-resumo" id="apoios">
+        <div class="section-title reveal">
+          <span class="section-kicker">06 / O que guia o trabalho</span>
+          <h2>Todo negócio se apoia em três coisas.</h2>
+        </div>
+        <dl class="apoios-lista reveal delay-100">
+          <div><dt>Presença</dt><dd>Ser encontrado por quem já procura. Aqui entram o site, o Google e os anúncios.</dd></div>
+          <div><dt>Resposta</dt><dd>Responder rápido, sem perder ninguém. Aqui entram o CRM e o WhatsApp.</dd></div>
+          <div><dt>Retorno</dt><dd>Fazer voltar quem já comprou. Aqui entram o acompanhamento e os painéis.</dd></div>
+        </dl>
       </section>
 
       <section class="section founder">
@@ -438,7 +379,7 @@
           </div>
         </div>
         <div class="reveal delay-100">
-          <span class="section-kicker">06 / Quem faz</span>
+          <span class="section-kicker">07 / Quem faz</span>
           <h2>Os três apoios vieram de ver onde as operações travam.</h2>
           <p>
             Antes de fundar a Delvechio Tech, Thiago passou por mais de 50
@@ -448,6 +389,7 @@
             perdia na resposta ou no retorno. Hoje ele trabalha sozinho, atende
             direto e também como parceiro de agências.
           </p>
+          <a class="card-link compact" href="https://www.linkedin.com/in/thiagodelvechio/" target="_blank" rel="noopener">Ver meu LinkedIn</a>
         </div>
       </section>
 
@@ -471,16 +413,30 @@
     </main>
 
     <footer class="site-footer">
-      <img src="assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" />
-      <p>Ser encontrado. Responder. Fazer voltar.</p>
-      <div>
-        <a href="diagnostico/">Diagnóstico</a>
-        <a href="templates/">Templates</a>
-        <a href="https://instagram.com/delvechio.tech" target="_blank" rel="noreferrer">Instagram</a>
+      <div class="footer-marca">
+        <img src="assets/logos/logo-horizontal.svg" alt="Delvechio Tech" width="460" height="56" loading="lazy" />
+        <p>Ser encontrado. Responder. Fazer voltar.</p>
+      </div>
+      <nav class="footer-links" aria-label="Rodapé">
+        <a href="#crm">CRM</a>
+        <a href="#sites">Sites</a>
+        <a href="portfolio/">Portfólio</a>
+        <a href="agente-ia/">Atendimento no WhatsApp</a>
+        <a href="templates/">Modelos de site</a>
+        <a href="diagnostico/">Diagnóstico gratuito</a>
+      </nav>
+      <div class="footer-links">
         <a href="mailto:contato@delvechio.tech">contato@delvechio.tech</a>
+        <a href="https://wa.me/5519991567756" target="_blank" rel="noopener">WhatsApp (19) 99156-7756</a>
+        <a href="https://instagram.com/delvechio.tech" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/thiagodelvechio/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="footer-legal">
+        <p>Thiago Delvechio Marketing e Tecnologia Ltda · CNPJ 62.978.094/0001-25 · Campinas/SP</p>
+        <p><a href="privacidade/">Política de privacidade</a> <button type="button" data-cookies-abrir>Preferências de cookies</button></p>
       </div>
     </footer>
 
-    <script src="script.js?v=20261210"></script>
+    <script src="script.js?v=20261231"></script>
   </body>
 </html>
